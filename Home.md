@@ -1,1 +1,2 @@
-Welcome to the GxE-TDA wiki!
+![](project_logo.png)
+Welcome to the HyppoX wiki!
